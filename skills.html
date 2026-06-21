@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mani Prasoon | Technical Skills</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .icon-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-bottom: 24px;
+    }
+    .icon-wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        background: rgba(255,255,255,0.03);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        transition: transform 0.3s ease, background 0.3s ease;
+    }
+    .icon-wrapper:hover {
+        transform: translateY(-5px);
+        background: rgba(255,255,255,0.08);
+    }
+    .icon-wrapper img {
+        width: 44px;
+        height: 44px;
+        border-radius: 8px;
+    }
+    .chip-row span {
+        transition: transform 0.3s ease;
+    }
+    .chip-row span:hover {
+        transform: translateY(-3px);
+        background: rgba(255,255,255,0.15);
+    }
+  </style>
+</head>
+<body>
+  <nav class="floating-dock" aria-label="Primary navigation">
+    <a class="dock-item active" href="skills.html" aria-label="Skills">
+      <img src="Portfolio components/Frame 52.svg" alt="">
+    </a>
+    <a class="dock-item" href="https://github.com/maniprasoon" target="_blank" rel="noreferrer" aria-label="GitHub">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+    </a>
+    <a class="dock-item" href="index.html" aria-label="Home">
+      <img src="Portfolio components/Home 02.svg" alt="">
+    </a>
+    <a class="dock-item" href="https://www.linkedin.com/in/mani-prasoon-miryala/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+    </a>
+    <a class="dock-item" href="https://drive.google.com/file/d/1Bg6dl05XOiRyn3ZFvhCPWl0y2CkFhBLy/view?usp=sharing" target="_blank" rel="noreferrer" aria-label="View Resume">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg>
+    </a>
+  </nav>
+
+  <main id="top">
+    <section class="skills section-pad" id="skills" aria-labelledby="skills-title">
+      <header class="site-header dark-header">
+        <p>@ Code by Mani Prasoon</p>
+        <p>Passionate AI Developer and Engineer, dedicated to crafting intelligent solutions and exceptional digital experiences through modern technologies.</p>
+      </header>
+      <h2 id="skills-title" class="slide-up">Skills that fuel my<br>passion</h2>
+      
+      <div class="skills-masonry">
+        <article class="skill-card slide-up">
+          <div class="icon-row">
+            <div class="icon-wrapper">
+                <img src="https://skillicons.dev/icons?i=py" alt="Python">
+            </div>
+            <div class="icon-wrapper">
+                <img src="https://skillicons.dev/icons?i=c" alt="C">
+            </div>
+            <div class="icon-wrapper">
+                <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript">
+            </div>
+            <div class="icon-wrapper">
+                <img src="https://skillicons.dev/icons?i=mysql" alt="SQL">
+            </div>
+          </div>
+          <h3>Programming Languages</h3>
+          <p>Proficient in problem-solving and applying programming languages to implement efficient data structures and algorithms.</p>
+        </article>
+        
+        <article class="skill-card slide-up" style="animation-delay: 0.1s;">
+          <div class="icon-row">
+            <div class="icon-wrapper">
+                <img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI">
+            </div>
+            <div class="icon-wrapper">
+                <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js">
+            </div>
+            <div class="icon-wrapper">
+                <img src="https://skillicons.dev/icons?i=express" alt="Express.js">
+            </div>
+            <div class="icon-wrapper">
+                <img src="https://skillicons.dev/icons?i=flask" alt="Flask">
+            </div>
+          </div>
+          <h3>Back-End Development</h3>
+          <p>Developing robust server-side logic and REST APIs to power dynamic and scalable web applications.</p>
+        </article>
+
+        <article class="skill-card slide-up" style="animation-delay: 0.2s;">
+          <div class="icon-row">
+            <div class="icon-wrapper">
+                <img src="https://skillicons.dev/icons?i=react" alt="React">
+            </div>
+            <div class="icon-wrapper">
+                <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js">
+            </div>
+            <div class="icon-wrapper">
+                <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind">
+            </div>
+            <div class="icon-wrapper">
+                <img src="https://skillicons.dev/icons?i=html,css" alt="HTML/CSS">
+            </div>
+          </div>
+          <h3>Front-End Development</h3>
+          <p>Building engaging and user-friendly web interfaces using modern frameworks and technologies with expertise.</p>
+        </article>
+
+        <article class="skill-card large slide-up" style="grid-column: 1 / -1;">
+          <div class="icon-row">
+            <div class="icon-wrapper">
+                <div style="font-size: 24px;">🦜🔗</div>
+            </div>
+            <div class="icon-wrapper">
+                <img src="https://skillicons.dev/icons?i=azure" alt="Azure">
+            </div>
+            <div class="icon-wrapper">
+                <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB">
+            </div>
+            <div class="icon-wrapper">
+                <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL">
+            </div>
+            <div class="icon-wrapper">
+                <img src="https://skillicons.dev/icons?i=aws" alt="AWS">
+            </div>
+            <div class="icon-wrapper">
+                <img src="https://skillicons.dev/icons?i=docker" alt="Docker">
+            </div>
+            <div class="icon-wrapper">
+                <img src="https://skillicons.dev/icons?i=git" alt="Git">
+            </div>
+            <div class="icon-wrapper">
+                <img src="https://skillicons.dev/icons?i=github" alt="GitHub">
+            </div>
+          </div>
+          <h3>AI/ML, Cloud & Deployment</h3>
+          <p>Building multi-agent RAG pipelines and experienced in deploying/managing applications using modern cloud platforms and tools.</p>
+        </article>
+
+        <article class="skill-card slide-up">
+          <div class="chip-row">
+            <span>Operating Systems</span>
+            <span>Computer Networks</span>
+            <span>Object-Oriented Programming</span>
+            <span>DSA</span>
+            <span>System Design</span>
+          </div>
+          <h3>Core Computer Science Concepts</h3>
+          <p>Demonstrating a strong foundation in core computer science principles, including problem-solving, system design, and efficient computing techniques.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="certifications section-pad" id="certifications" aria-labelledby="cert-title" style="padding-top: 100px;">
+      <div class="section-heading split-heading slide-up">
+        <h2 id="cert-title">Certifications &<br>Achievements</h2>
+        <p>A showcase of my professional credentials and published research</p>
+      </div>
+      <div class="cert-grid">
+        <article class="cert-card slide-up">
+          <img src="https://skillicons.dev/icons?i=aws" alt="AWS" class="cert-icon" style="margin: 0 auto 16px; height: 54px; width: auto;">
+          <h3>AWS Cloud Foundations</h3>
+          <p class="cert-issuer">AWS Academy</p>
+          <p class="cert-date">April 2025</p>
+        </article>
+        <article class="cert-card slide-up">
+          <img src="https://skillicons.dev/icons?i=py" alt="Python" class="cert-icon" style="margin: 0 auto 16px; height: 54px; width: auto;">
+          <h3>Python for Data Science</h3>
+          <p class="cert-issuer">NPTEL</p>
+          <p class="cert-date">March 2025</p>
+        </article>
+        <article class="cert-card slide-up">
+          <img src="https://i.postimg.cc/520np2J3/info.png" alt="Infosys" class="cert-icon" style="margin: 0 auto 16px; border-radius: 8px; height: 54px; width: auto;">
+          <h3>Generative AI for Developers</h3>
+          <p class="cert-issuer">Infosys Springboard</p>
+          <p class="cert-date">June 2025</p>
+        </article>
+        <article class="cert-card slide-up">
+          <img src="https://i.postimg.cc/Fz674pfc/LInguaskill.png" alt="Cambridge" class="cert-icon" style="margin: 0 auto 16px; border-radius: 8px; height: 54px; width: auto; background: #fff; padding: 4px;">
+          <h3>LinguaSkill B2</h3>
+          <p class="cert-issuer">Cambridge English</p>
+          <p class="cert-date">July 2023</p>
+        </article>
+        <article class="cert-card slide-up">
+          <img src="https://i.postimg.cc/520np2J3/info.png" alt="Infosys" class="cert-icon" style="margin: 0 auto 16px; border-radius: 8px; height: 54px; width: auto;">
+          <h3>Front End Web Developer</h3>
+          <p class="cert-issuer">Infosys Springboard</p>
+          <p class="cert-date">2024</p>
+        </article>
+        <article class="cert-card slide-up">
+          <img src="https://i.postimg.cc/520np2J3/info.png" alt="Infosys" class="cert-icon" style="margin: 0 auto 16px; border-radius: 8px; height: 54px; width: auto;">
+          <h3>Artificial Intelligence Primer</h3>
+          <p class="cert-issuer">Infosys Springboard</p>
+          <p class="cert-date">2024</p>
+        </article>
+        <article class="cert-card slide-up">
+          <img src="https://i.postimg.cc/dtQBtVhs/TCS-ION.png" alt="TCS" class="cert-icon" style="margin: 0 auto 16px; border-radius: 8px; height: 54px; width: auto;">
+          <h3>Career Edge</h3>
+          <p class="cert-issuer">TCS ION</p>
+          <p class="cert-date">2024</p>
+        </article>
+        <article class="cert-card slide-up">
+          <img src="https://i.postimg.cc/520np2J3/info.png" alt="Infosys" class="cert-icon" style="margin: 0 auto 16px; border-radius: 8px; height: 54px; width: auto;">
+          <h3>Prompt Engineering</h3>
+          <p class="cert-issuer">AI Certification</p>
+          <p class="cert-date">2024</p>
+        </article>
+        <article class="cert-card slide-up">
+          <img src="https://i.postimg.cc/5ygSqZRb/IBM.png" alt="IBM" class="cert-icon" style="margin: 0 auto 16px; border-radius: 8px; height: 54px; width: auto;">
+          <h3>Journey to Cloud</h3>
+          <p class="cert-issuer">IBM SkillsBuild</p>
+          <p class="cert-date">2024</p>
+        </article>
+        <article class="cert-card slide-up" style="grid-column: 1 / -1; background: rgba(255,255,255,0.08); text-align: left;">
+          <h3 style="color: #64c8ff;">Publication (IJERT)</h3>
+          <p style="font-size: 18px; margin-bottom: 12px; color: #fff;">A Bio-Cryptographic Approach to AES Key Generation using Randomized DNA Genes and Binary Encoding.</p>
+          <p class="cert-issuer">Vol. 14 Issue 05</p>
+          <p class="cert-date">May 2025</p>
+        </article>
+        <article class="cert-card slide-up" style="grid-column: 1 / -1; background: rgba(255,255,255,0.08); text-align: left;">
+          <h3 style="color: #64c8ff;">Conference Paper (ICAISC)</h3>
+          <p style="font-size: 18px; margin-bottom: 12px; color: #fff;">DeepSightDR: Deep Learning Powered Diabetic Retinopathy Detection.</p>
+          <p class="cert-issuer">Methodist College</p>
+          <p class="cert-date">June 2025</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact" aria-labelledby="contact-title" style="border-top: 1px solid rgba(255,255,255,0.1); background: #000; color: #fff;">
+      <div class="contact-title slide-up">
+        <p>That's all for now.</p>
+        <h2 id="contact-title">Let's talk</h2>
+      </div>
+      <a class="contact-orbit slide-up" href="https://mail.google.com/mail/u/0/?fs=1&to=maniprasoonm@gmail.com&tf=cm" target="_blank">Reach out</a>
+      <div class="contact-details slide-up" style="border-top-color: rgba(255,255,255,0.2);">
+        <p><span>Email:</span><a href="https://mail.google.com/mail/u/0/?fs=1&to=maniprasoonm@gmail.com&tf=cm" target="_blank" style="color: #fff;">maniprasoonm@gmail.com</a></p>
+        <p><span>Phone:</span><a href="tel:+918523035354" style="color: #fff;">+91-8523035354</a></p>
+        <p><span>LinkedIn:</span><a href="https://www.linkedin.com/in/mani-prasoon-miryala/" target="_blank" rel="noreferrer" style="color: #fff;">mani-prasoon-miryala</a></p>
+        <p><span>GitHub:</span><a href="https://github.com/maniprasoon" target="_blank" rel="noreferrer" style="color: #fff;">github.com/maniprasoon</a></p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Intersection Observer for scroll animations
+    document.addEventListener("DOMContentLoaded", () => {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.slide-up').forEach((el) => {
+            observer.observe(el);
+        });
+    });
+  </script>
+</body>
+</html>
